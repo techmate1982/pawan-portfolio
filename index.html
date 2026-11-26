@@ -1,0 +1,1120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Pawan Kumar Dwivedi - AI Automation Consultant, Software Developer and Business Automation Specialist. Portfolio of AI, WhatsApp and OpenAI integration projects.">
+<meta name="theme-color" content="#080e1b">
+
+<title>Pawan Kumar Dwivedi | AI Automation & Software Development</title>
+
+<style>
+:root {
+    --bg: #080e1b;
+    --surface: #111c2e;
+    --surface2: #16243a;
+    --text: #e8eef8;
+    --muted: #9aabc2;
+    --accent: #38bdf8;
+    --accent2: #818cf8;
+    --border: rgba(148,163,184,.17);
+    --green: #34d399;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.container {
+    width: min(1120px, 92%);
+    margin: auto;
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(8,14,27,.94);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--border);
+}
+
+.nav-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 68px;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: 800;
+    color: white;
+}
+
+.logo span {
+    color: var(--accent);
+}
+
+.nav-links {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.nav-links a:hover {
+    color: var(--accent);
+}
+
+.hero {
+    padding: 105px 0 90px;
+    background:
+    radial-gradient(ellipse at 85% 20%, rgba(56,189,248,.15), transparent 35%),
+    radial-gradient(ellipse at 10% 80%, rgba(129,140,248,.12), transparent 35%);
+}
+
+.eyebrow {
+    color: var(--accent);
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 6vw, 65px);
+    line-height: 1.13;
+    max-width: 850px;
+    margin-bottom: 20px;
+}
+
+.gradient {
+    background: linear-gradient(90deg,#38bdf8,#818cf8);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.hero h2 {
+    font-size: clamp(18px, 3vw, 24px);
+    color: #b6c7dd;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    max-width: 760px;
+    color: var(--muted);
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.btn {
+    padding: 12px 22px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 700;
+    display: inline-block;
+    transition: .2s;
+}
+
+.btn-primary {
+    background: var(--accent);
+    color: #06111e;
+}
+
+.btn-primary:hover {
+    background: #7dd3fc;
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    border: 1px solid var(--border);
+    color: white;
+}
+
+.btn-outline:hover {
+    border-color: var(--accent);
+}
+
+.hero-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 35px;
+    margin-top: 55px;
+}
+
+.stat strong {
+    display: block;
+    font-size: 24px;
+    color: white;
+}
+
+.stat span {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+section {
+    padding: 75px 0;
+    scroll-margin-top: 75px;
+}
+
+.section-label {
+    color: var(--accent);
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.section-title {
+    font-size: clamp(27px,4vw,38px);
+    color: white;
+    margin-bottom: 12px;
+}
+
+.section-description {
+    color: var(--muted);
+    max-width: 720px;
+    margin-bottom: 35px;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 25px;
+}
+
+.panel {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 28px;
+    border-radius: 12px;
+}
+
+.panel h3 {
+    margin-bottom: 13px;
+    color: white;
+}
+
+.panel p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.focus-list {
+    list-style: none;
+}
+
+.focus-list li {
+    color: var(--muted);
+    padding: 9px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 14px;
+}
+
+.focus-list li::before {
+    content: "✓";
+    color: var(--green);
+    margin-right: 10px;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 18px;
+}
+
+.skill-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 23px;
+    transition: .2s;
+}
+
+.skill-card:hover,
+.project-card:hover {
+    border-color: rgba(56,189,248,.55);
+    transform: translateY(-4px);
+}
+
+.skill-icon {
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.skill-card h3 {
+    font-size: 17px;
+    margin-bottom: 9px;
+}
+
+.skill-card p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 22px;
+}
+
+.project-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: .2s;
+}
+
+.project-top {
+    padding: 22px 24px 12px;
+    background: linear-gradient(135deg,#152b43,#111c2e);
+}
+
+.project-number {
+    font-size: 12px;
+    color: var(--accent);
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.project-content {
+    padding: 20px 24px 25px;
+}
+
+.project-content h3 {
+    font-size: 19px;
+    margin-bottom: 10px;
+    color: white;
+}
+
+.project-content p {
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 15px;
+}
+
+.status {
+    display: inline-block;
+    padding: 4px 10px;
+    font-size: 10px;
+    border-radius: 20px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+    background: rgba(52,211,153,.12);
+    color: var(--green);
+    margin-bottom: 12px;
+}
+
+.status.progress {
+    color: #fbbf24;
+    background: rgba(251,191,36,.12);
+}
+
+.status.tested {
+    color: #93c5fd;
+    background: rgba(59,130,246,.13);
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.tag {
+    background: rgba(56,189,248,.09);
+    border: 1px solid rgba(56,189,248,.17);
+    color: #7dd3fc;
+    padding: 4px 9px;
+    font-size: 10px;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+.project-note {
+    margin-top: 14px;
+    font-size: 11px;
+    color: #8294ac;
+}
+
+.experience {
+    border-left: 2px solid #263c59;
+    margin-left: 8px;
+    padding-left: 25px;
+}
+
+.exp-item {
+    position: relative;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 22px;
+    margin-bottom: 20px;
+}
+
+.exp-item::before {
+    content: "";
+    position: absolute;
+    left: -33px;
+    top: 27px;
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background: var(--accent);
+    border: 3px solid var(--bg);
+}
+
+.exp-item h3 {
+    color: white;
+    font-size: 18px;
+}
+
+.exp-role {
+    color: var(--accent);
+    font-size: 13px;
+    font-weight: 700;
+    margin: 5px 0 10px;
+}
+
+.exp-item p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.tech-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tech-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 10px 16px;
+    border-radius: 6px;
+    color: #c5d5e9;
+    font-size: 13px;
+}
+
+.contact-box {
+    text-align: center;
+    padding: 50px 25px;
+    border: 1px solid var(--border);
+    background: linear-gradient(135deg,#142941,#111c2e);
+    border-radius: 14px;
+}
+
+.contact-box p {
+    color: var(--muted);
+    margin: 12px auto 25px;
+    max-width: 600px;
+}
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.contact-links a {
+    color: var(--accent);
+    font-size: 14px;
+}
+
+footer {
+    text-align: center;
+    padding: 28px;
+    color: var(--muted);
+    font-size: 12px;
+    border-top: 1px solid var(--border);
+}
+
+@media(max-width:800px) {
+    .skills-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(max-width:600px) {
+    .nav-inner {
+        padding: 14px 0;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+    .nav-links {
+        gap: 14px;
+    }
+    .hero {
+        padding: 70px 0;
+    }
+    .projects-grid,
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+    .hero-stats {
+        gap: 20px;
+    }
+    section {
+        padding: 55px 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="container nav-inner">
+        <a class="logo" href="#home">PAWAN<span>.</span></a>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#skills">Expertise</a>
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </div>
+</nav>
+
+<header class="hero" id="home">
+    <div class="container">
+
+        <div class="eyebrow">AI Automation · Software Development · Business Solutions</div>
+
+        <h1>
+            Pawan Kumar <span class="gradient">Dwivedi</span>
+        </h1>
+
+        <h2>AI Automation & Integration Specialist | Software Developer</h2>
+
+        <p class="hero-description">
+            Technology professional with 10+ years of experience in
+            software development, web technologies and digital business solutions.
+            I build practical AI-powered workflows, chatbot integrations,
+            WhatsApp automation systems and custom business applications
+            that solve real operational problems.
+        </p>
+
+        <div class="buttons">
+            <a href="#projects" class="btn btn-primary">Explore My Projects</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+
+        <div class="hero-stats">
+            <div class="stat">
+                <strong>10+</strong>
+                <span>Years in Technology</span>
+            </div>
+            <div class="stat">
+                <strong>AI + APIs</strong>
+                <span>Integration Focus</span>
+            </div>
+            <div class="stat">
+                <strong>PHP / MySQL</strong>
+                <span>Development Stack</span>
+            </div>
+            <div class="stat">
+                <strong>B2B</strong>
+                <span>Business Solutions</span>
+            </div>
+        </div>
+
+    </div>
+</header>
+
+<main>
+
+<section id="about">
+    <div class="container">
+
+        <div class="section-label">Introduction</div>
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-grid">
+
+            <div class="panel">
+                <h3>Technology Meets Business Automation</h3>
+
+                <p>
+                    I am a software development and digital business
+                    professional with over a decade of experience
+                    working across web development, database systems,
+                    API integrations, digital marketing and business
+                    technology solutions.
+                    <br><br>
+                    My current focus is practical AI adoption:
+                    integrating AI models into existing business
+                    workflows, building customer communication
+                    automation, developing chatbot solutions and
+                    connecting business systems through APIs and webhooks.
+                    <br><br>
+                    I have worked with businesses on customer engagement,
+                    lead management, follow-up automation, digital
+                    applications and online business operations.
+                    <br><br>
+                    My approach is to understand the actual business
+                    problem first and then select the appropriate
+                    technology to solve it.
+                </p>
+            </div>
+
+            <div class="panel">
+                <h3>What I Focus On</h3>
+
+                <ul class="focus-list">
+                    <li>AI-powered business applications</li>
+                    <li>WhatsApp chatbot integrations</li>
+                    <li>Customer support automation</li>
+                    <li>Lead generation and follow-ups</li>
+                    <li>OpenAI API integrations</li>
+                    <li>Workflow automation</li>
+                    <li>Custom PHP/MySQL applications</li>
+                    <li>Digital business development</li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section id="skills">
+    <div class="container">
+
+        <div class="section-label">Technical capabilities</div>
+        <h2 class="section-title">Core Expertise</h2>
+
+        <p class="section-description">
+            A combination of software engineering, AI integration,
+            workflow automation and digital business technologies.
+        </p>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <div class="skill-icon">🤖</div>
+                <h3>AI & LLM Integration</h3>
+                <p>
+                    OpenAI API, ChatGPT, Gemini integrations,
+                    prompt engineering, AI chatbot workflows,
+                    conversational AI and AI-assisted applications.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">⚙️</div>
+                <h3>Workflow Automation</h3>
+                <p>
+                    Zapier, Google Apps Script, Google Sheets,
+                    REST APIs, webhooks, scheduled tasks,
+                    workflow logic and business process automation.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">💬</div>
+                <h3>WhatsApp Automation</h3>
+                <p>
+                    WhatsApp Business API, third-party WhatsApp
+                    platforms, chatbot configuration, automated
+                    messages, customer follow-ups and integrations.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">💻</div>
+                <h3>Software Development</h3>
+                <p>
+                    PHP, JavaScript, ASP.NET, C#,
+                    MySQL, SQL Server, HTML, CSS,
+                    database design and web application development.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">🌐</div>
+                <h3>Web & CMS Development</h3>
+                <p>
+                    WordPress, Elementor, PHP-based websites,
+                    website customization, integrations,
+                    performance and website management.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">📈</div>
+                <h3>Digital Business Growth</h3>
+                <p>
+                    SEO, technical SEO, digital marketing,
+                    social media automation, B2B marketing,
+                    lead generation and business development.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <div class="container">
+
+        <div class="section-label">Selected Work</div>
+        <h2 class="section-title">AI & Automation Projects</h2>
+
+        <p class="section-description">
+            Practical implementations and development projects
+            involving AI integration, messaging automation,
+            business workflows and custom applications.
+            Project statuses are identified individually.
+        </p>
+
+        <div class="projects-grid">
+
+            <!-- Project 1 -->
+            <article class="project-card">
+                <div class="project-top">
+                    <div class="project-number">PROJECT 01 · SAAS</div>
+                </div>
+                <div class="project-content">
+                    <span class="status progress">In Development</span>
+                    <h3>Multi-Tenant WhatsApp AI Automation SaaS</h3>
+                    <p>
+                        Developing a PHP/MySQL-based WhatsApp automation
+                        platform concept with admin and client management,
+                        configurable chatbot workflows, message handling,
+                        automated triggers and integration capabilities.
+                        Designed around the needs of multiple business
+                        customers.
+                    </p>
+                    <div class="tags">
+                        <span class="tag">PHP</span>
+                        <span class="tag">MySQL</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">WhatsApp API</span>
+                        <span class="tag">Webhooks</span>
+                        <span class="tag">OpenAI</span>
+                    </div>
+                    <div class="project-note">
+                        Platform development and feature implementation
+                        are ongoing.
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="project-card">
+                <div class="project-top">
+                    <div class="project-number">PROJECT 02 · CUSTOMER SUPPORT</div>
+                </div>
+                <div class="project-content">
+                    <span class="status">Implemented</span>
+                    <h3>WhatsApp + OpenAI Customer Engagement</h3>
+                    <p>
+                        Implemented a webhook-driven workflow connecting
+                        incoming WhatsApp messages with application logic
+                        and OpenAI API responses. The integration enables
+                        AI-assisted customer communication and dynamic
+                        responses based on incoming enquiries.
+                    </p>
+                    <div class="tags">
+                        <span class="tag">OpenAI API</span>
+                        <span class="tag">PHP</span>
+                        <span class="tag">WhatsApp API</span>
+                        <span class="tag">REST API</span>
+                        <span class="tag">Webhooks</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article class="project-card">
+                <div class="project-top">
+                    <div class="project-number">PROJECT 03 · LEAD AUTOMATION</div>
+                </div>
+                <div class="project-content">
+                    <span class="status">Implemented</span>
+                    <h3>Automated Lead Nurturing & Cart Recovery</h3>
+                    <p>
+                        Worked on customer engagement and lead recovery
+                        workflows for an e-commerce business. Integrated
+                        WhatsApp messaging, OpenAI-assisted communication,
+                        Zapier workflows and webhook-based automation
+                        to support lead nurturing and abandoned-cart
+                        follow-ups.
+                    </p>
+                    <div class="tags">
+                        <span class="tag">WhatsApp API</span>
+                        <span class="tag">OpenAI</span>
+                        <span class="tag">Zapier</span>
+                        <span class="tag">PHP</span>
+                        <span class="tag">Webhooks</span>
+                        <span class="tag">Google Sheets</span>
+                    </div>
+                    <div class="project-note">
+                        SWSKINN / AURASA business workflow.
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 4 -->
+            <article class="project-card">
+                <div class="project-top">
+                    <div class="project-number">PROJECT 04 · FOLLOW-UP AUTOMATION</div>
+                </div>
+                <div class="project-content">
+                    <span class="status">Built</span>
+                    <h3>Google Sheets to WhatsApp Follow-Up System</h3>
+                    <p>
+                        Developed an automated follow-up workflow using
+                        Google Apps Script and Google Sheets.
+                        The system manages initial WhatsApp communication
+                        and scheduled reminders at 24 hours, 2 days
+                        and 3 days, based on follow-up status and
+                        scheduling logic.
+                    </p>
+                    <div class="tags">
+                        <span class="tag">Google Apps Script</span>
+                        <span class="tag">Google Sheets</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">WhatsApp API</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 5 -->
+            <article class="project-card">
+                <div class="project-top">
+                    <div class="project-number">PROJECT 05 · AI APPLICATION</div>
+                </div>
+                <div class="project-content">
+                    <span class="status">Developed</span>
+                    <h3>AI-Powered Skin Assessment Application</h3>
+                    <p>
+                        Developed a PHP/MySQL-based skin assessment
+                        application for MySkincareZone. The application
+                        combines AI-assisted skin analysis workflows
+                        with user information and generates downloadable
+                        assessment reports using PDF generation.
+                    </p>
+                    <div class="tags">
+                        <span class="tag">PHP</span>
+                        <span class="tag">MySQL</span>
+                        <span class="tag">AI Integration</span>
+                        <span class="tag">API Integration</span>
+                        <span class="tag">DOMPDF</span>
+                    </div>
+                    <div class="project-note">
+                        Application: myskincarezone.com
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 6 -->
+            <article class="project-card">
+                <div class="project-top">
+                    <div class="project-number">PROJECT 06 · CONVERSATIONAL AI</div>
+                </div>
+                <div class="project-content">
+                    <span class="status tested">Created & Tested</span>
+                    <h3>WhatsApp Business AI Astrology Agent</h3>
+                    <p>
+                        Created and tested a conversational AI agent
+                        through a WhatsApp Business messaging workflow.
+                        Explored automated message handling, AI-generated
+                        responses and conversational interaction
+                        for a specialized business use case.
+                    </p>
+                    <div class="tags">
+                        <span class="tag">Conversational AI</span>
+                        <span class="tag">WhatsApp Business</span>
+                        <span class="tag">AI Integration</span>
+                        <span class="tag">Chatbot Workflows</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 7 -->
+            <article class="project-card">
+                <div class="project-top">
+                    <div class="project-number">PROJECT 07 · CLIENT AUTOMATION</div>
+                </div>
+                <div class="project-content">
+                    <span class="status">Client Implementations</span>
+                    <h3>Business Chatbot & Social Media Automation</h3>
+                    <p>
+                        Worked on client onboarding, chatbot setup,
+                        product demonstrations and configuration
+                        of WhatsApp and social media automation
+                        solutions. Helped businesses understand
+                        chatbot capabilities and configure their
+                        customer communication workflows.
+                    </p>
+                    <div class="tags">
+                        <span class="tag">Chatbot Development</span>
+                        <span class="tag">WhatsApp API</span>
+                        <span class="tag">Instagram Automation</span>
+                        <span class="tag">Facebook Automation</span>
+                        <span class="tag">Client Onboarding</span>
+                    </div>
+                    <div class="project-note">
+                        Client-facing work at Unlimited Chatbot.
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 8 -->
+            <article class="project-card">
+                <div class="project-top">
+                    <div class="project-number">PROJECT 08 · BUSINESS AUTOMATION</div>
+                </div>
+                <div class="project-content">
+                    <span class="status tested">Exploration & Development</span>
+                    <h3>AI-Powered Business Workflow Automation</h3>
+                    <p>
+                        Exploring practical integrations of AI models
+                        and automation tools for business operations,
+                        including lead handling, data processing,
+                        research, reporting and customer communication.
+                        Focused on connecting APIs, application logic
+                        and existing business systems.
+                    </p>
+                    <div class="tags">
+                        <span class="tag">OpenAI API</span>
+                        <span class="tag">Gemini</span>
+                        <span class="tag">Zapier</span>
+                        <span class="tag">Google Apps Script</span>
+                        <span class="tag">REST APIs</span>
+                    </div>
+                    <div class="project-note">
+                        Individual workflows and experiments have
+                        different implementation stages.
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<section id="experience">
+    <div class="container">
+
+        <div class="section-label">Professional Background</div>
+        <h2 class="section-title">Work Experience</h2>
+
+        <p class="section-description">
+            Professional experience across software development,
+            AI automation, client solutions and international
+            business development.
+        </p>
+
+        <div class="experience">
+
+            <div class="exp-item">
+                <h3>Satya Ornapack / ConnectUs Electric</h3>
+                <div class="exp-role">
+                    Global Sales Head | September 2026 – Present
+                </div>
+                <p>
+                    Focused on international business development,
+                    export market research, international distributor
+                    acquisition, buyer outreach, SEO, website
+                    management and digital marketing.
+                    Exploring technology-driven approaches to
+                    international B2B business development.
+                </p>
+            </div>
+
+            <div class="exp-item">
+                <h3>Unlimited Chatbot</h3>
+                <div class="exp-role">
+                    AI Automation & Customer Solutions
+                </div>
+                <p>
+                    Worked on chatbot demonstrations, client setup,
+                    WhatsApp Business API integrations, third-party
+                    messaging platforms and social media automation.
+                    Assisted clients with configuring automation
+                    workflows and understanding AI chatbot solutions.
+                </p>
+            </div>
+
+            <div class="exp-item">
+                <h3>SWSKINN / AURASA</h3>
+                <div class="exp-role">
+                    WordPress Developer & Digital Marketing
+                </div>
+                <p>
+                    Worked on website development, e-commerce
+                    operations, customer engagement workflows,
+                    WhatsApp integrations, lead nurturing,
+                    marketing automation and digital growth.
+                </p>
+            </div>
+
+            <div class="exp-item">
+                <h3>Independent Software Development Projects</h3>
+                <div class="exp-role">
+                    Software & Web Application Development
+                </div>
+                <p>
+                    Experience building PHP-based applications,
+                    database-driven websites, WordPress solutions,
+                    custom integrations, API connections and
+                    business-oriented web applications.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section id="technology">
+    <div class="container">
+
+        <div class="section-label">Tools & Technologies</div>
+        <h2 class="section-title">Technology Stack</h2>
+
+        <p class="section-description">
+            Technologies used across development, integrations,
+            automation and digital business projects.
+        </p>
+
+        <div class="tech-grid">
+            <span class="tech-item">OpenAI API</span>
+            <span class="tech-item">ChatGPT</span>
+            <span class="tech-item">Google Gemini</span>
+            <span class="tech-item">Prompt Engineering</span>
+            <span class="tech-item">Zapier</span>
+            <span class="tech-item">Google Apps Script</span>
+            <span class="tech-item">WhatsApp Business API</span>
+            <span class="tech-item">REST APIs</span>
+            <span class="tech-item">Webhooks</span>
+            <span class="tech-item">PHP</span>
+            <span class="tech-item">JavaScript</span>
+            <span class="tech-item">Python</span>
+            <span class="tech-item">MySQL</span>
+            <span class="tech-item">SQL Server</span>
+            <span class="tech-item">ASP.NET</span>
+            <span class="tech-item">C#</span>
+            <span class="tech-item">HTML5</span>
+            <span class="tech-item">CSS3</span>
+            <span class="tech-item">WordPress</span>
+            <span class="tech-item">Elementor</span>
+            <span class="tech-item">GitHub</span>
+            <span class="tech-item">SEO</span>
+            <span class="tech-item">Digital Marketing</span>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <div class="container">
+
+        <div class="contact-box">
+
+            <div class="section-label">Let's Connect</div>
+
+            <h2 class="section-title">
+                Have a Business Problem to Solve?
+            </h2>
+
+            <p>
+                I am interested in AI automation projects,
+                software development opportunities, API integrations,
+                business process automation and international
+                technology collaborations.
+            </p>
+
+            <div class="buttons" style="justify-content:center">
+                <a href="mailto:appsoftitsol@gmail.com"
+                   class="btn btn-primary">
+                    Contact Me
+                </a>
+                <a href="https://www.linkedin.com/in/pawan-kumar-dwivedi/"
+                   target="_blank" rel="noopener noreferrer"
+                   class="btn btn-outline">
+                    LinkedIn Profile
+                </a>
+            </div>
+
+            <br>
+
+            <div class="contact-links">
+                <a href="mailto:appsoftitsol@gmail.com">
+                    Email
+                </a>
+                <a href="https://github.com/techmate1982"
+                   target="_blank" rel="noopener noreferrer">
+                    GitHub
+                </a>
+                <a href="https://www.linkedin.com/in/pawan-kumar-dwivedi/"
+                   target="_blank" rel="noopener noreferrer">
+                    LinkedIn
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <p>
+        © <span id="year"></span> Pawan Kumar Dwivedi.
+        All Rights Reserved.
+    </p>
+    <p>AI Automation · Software Development · Business Solutions</p>
+</footer>
+
+<script>
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+</script>
+
+</body>
+</html>
